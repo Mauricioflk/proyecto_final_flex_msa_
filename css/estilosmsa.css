@@ -1,0 +1,196 @@
+/* ── GENERAL ─────────────────────────────────────────── */
+span {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+}
+h2 {
+  text-align: center;
+}
+/* ── HEADER ──────────────────────────────────────────── */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1%;
+  background-color: rgb(42, 158, 241);
+  box-shadow: 0 6px 12px black;
+  position: sticky;
+  top: 0;
+  z-index: 9999;
+  font-weight: bold;
+}
+
+.izquierda {
+  display: flex;
+  gap: 4%;
+  flex: 1;
+}
+
+.titulo {
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+.fun, .house {
+  color: white;
+}
+
+.menu {
+  display: flex;
+  gap: 20px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+/* ── FRANJA INICIO ───────────────────────────────────── */
+.franja {
+  display: flex;
+  width: 100%;
+  height: 600px;
+}
+
+.franja img {
+  flex: 1;
+  width: 33.33%;
+  height: 100%;
+}
+
+/* ── GALERÍA MAQUETAS ────────────────────────────────── */
+.galeria-central {
+  width: 90%;
+
+}
+
+.caja-grande {
+    flex-wrap: wrap;
+  display: flex;
+  gap: 20px;
+  background-color: white;
+  border-radius: 2em;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.caja-pequeña {
+  flex: 1;
+  background-color: white;
+  border-radius: 1em;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.caja-pequeña img {
+  width: 100%;
+  height: 650px;
+  border-radius: 0.8em;
+  display: block;
+}
+
+.caja-pequeña p {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+}
+
+/* ── SECCIÓN SOBRE + CARRUSEL + CONTACTO ─────────────── */
+.sobre-contenedor {
+  display: flex;
+  align-items: stretch;
+  gap: 30px;
+}
+
+.sobre-funhouse {
+  width: 30%;
+  border: 2px solid black;
+  border-radius: 2em;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  font-family: Arial, Helvetica, sans-serif;
+}
+.sobre-funhouse p {
+  font-size: 20px;
+}
+
+/* ── CARRUSEL ────────────────────────────────────────── */
+/*Este carrusel se lo he pedido a claude, una ia especializada en codigo. no queria hacer javascript y me devolvio una manera de hacerlo en el css*/
+.carrusel {
+  flex: 1;
+  position: relative;
+  border: 2px solid black;
+  border-radius: 2em;
+  overflow: hidden;
+  height: 400px;
+}
+
+.carrusel input[type="radio"] {
+  display: none;
+}
+
+.fotos {
+  display: flex;
+  width: 300%;
+  height: 100%;
+  transition: transform 0.4s ease;
+}
+
+.fotos img {
+  width: 33.33%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#f1:checked ~ .fotos { transform: translateX(0%); }
+#f2:checked ~ .fotos { transform: translateX(-33.33%); }
+#f3:checked ~ .fotos { transform: translateX(-66.66%); }
+
+.puntos {
+  position: absolute;
+  bottom: 10px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.puntos label {
+  width: 14px;
+  height: 14px;
+  background-color: rgba(255,255,255,0.6);
+  border-radius: 50%;
+  cursor: pointer;
+  display: block;
+}
+
+#f1:checked ~ .puntos label[for="f1"],
+#f2:checked ~ .puntos label[for="f2"],
+#f3:checked ~ .puntos label[for="f3"] {
+  background-color: rgb(42, 158, 241);
+}
+
+/* ── CONTACTO ────────────────────────────────────────── */
+.contacta {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.contacta h2 {
+  font-size: 24px;
+}
+
+.contacta p {
+  color: grey;
+}
+
+.logo-instagram {
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+}
+
